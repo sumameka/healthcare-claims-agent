@@ -1,0 +1,12 @@
+CLINICAL NOTE
+Patient ID: P1002
+Date: 2026-01-07
+Diagnosis: D001
+Clinical Summary:
+Patient presents with symptoms consistent with D001.
+Diagnostic Test:
+MRI performed on 2026-01-05. Findings support the diagnosis.
+Treatment History:
+No documentation confirming six weeks of prior conservative treatment.
+Assessment:
+Diagnosis and diagnostic evidence are present; treatment history is incomplete.

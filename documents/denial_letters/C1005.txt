@@ -1,0 +1,11 @@
+CLAIM DENIAL NOTICE
+Claim ID: C1005
+Patient ID: P1005
+Provider ID: PR003
+Policy Reference: P002
+Decision: DENIED
+Denial Reason: Procedure not covered for submitted diagnosis.
+Explanation:
+Policy P002 covers PROC002 for eligible diagnosis D002. The submitted diagnosis is D004.
+Required Action:
+Review coverage eligibility.

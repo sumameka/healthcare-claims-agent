@@ -1,0 +1,11 @@
+CLAIM DENIAL NOTICE
+Claim ID: C1006
+Patient ID: P1006
+Provider ID: PR001
+Policy Reference: P001
+Decision: DENIED
+Denial Reason: Duplicate claim.
+Explanation:
+A substantially identical claim appears to have been submitted for the same patient and provider.
+Required Action:
+Review claim history and determine which submission is valid.

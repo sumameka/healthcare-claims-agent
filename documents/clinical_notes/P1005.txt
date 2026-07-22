@@ -1,0 +1,10 @@
+CLINICAL NOTE
+Patient ID: P1005
+Date: 2026-01-14
+Diagnosis: D004
+Clinical Summary:
+Patient has documented D004.
+Procedure Requested:
+PROC002.
+Assessment:
+Policy P002 covers PROC002 only for eligible diagnosis D002. The submitted diagnosis is D004 and does not meet the policy criteria.

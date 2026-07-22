@@ -1,0 +1,10 @@
+CLINICAL NOTE
+Patient ID: P1004
+Date: 2026-01-12
+Diagnosis: D003
+Clinical Summary:
+Patient has documented D003.
+Diagnostic Evidence:
+Available.
+Assessment:
+The submitted diagnosis does not match the eligible diagnosis D001 required for PROC001 under Policy P001.

@@ -1,0 +1,20 @@
+POLICY ID: P002
+POLICY NAME: Cardiac Intervention Coverage
+
+Covered Procedure: PROC002
+Eligible Diagnosis: D002
+
+Coverage Criteria:
+1. The patient must have documented diagnosis D002.
+2. A cardiology evaluation must be documented.
+3. A relevant cardiac diagnostic test must be documented.
+4. Prior authorization is required before the procedure.
+
+Required Documentation:
+- Diagnosis confirmation
+- Cardiology evaluation
+- Cardiac diagnostic test
+- Prior authorization
+
+Exclusion:
+Claims may be denied if prior authorization was not obtained or required evidence is missing.

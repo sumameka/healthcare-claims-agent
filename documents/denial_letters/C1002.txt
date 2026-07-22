@@ -1,0 +1,11 @@
+CLAIM DENIAL NOTICE
+Claim ID: C1002
+Patient ID: P1002
+Provider ID: PR002
+Policy Reference: P001
+Decision: DENIED
+Denial Reason: Prior treatment history not documented.
+Explanation:
+Policy P001 requires documentation of six weeks of conservative treatment. This evidence was not found.
+Required Action:
+Submit treatment history documentation.

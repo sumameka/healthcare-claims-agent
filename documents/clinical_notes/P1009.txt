@@ -1,0 +1,10 @@
+CLINICAL NOTE
+Patient ID: P1009
+Date: 2026-01-27
+Diagnosis: D003
+Clinical Summary:
+Patient reports symptoms, but the available documentation does not establish sufficient medical necessity for PROC003.
+Diagnostic Evidence:
+Limited.
+Assessment:
+Additional clinical evidence is recommended before determining medical necessity.

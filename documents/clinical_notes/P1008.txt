@@ -1,0 +1,12 @@
+CLINICAL NOTE
+Patient ID: P1008
+Date: 2026-01-23
+Diagnosis: D002
+Clinical Summary:
+Patient evaluated for possible cardiac condition.
+Cardiology Evaluation:
+Mentioned in the clinical record.
+Diagnostic Test:
+No cardiac diagnostic report is available in the submitted documentation.
+Authorization:
+Prior authorization is documented.

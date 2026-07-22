@@ -1,0 +1,12 @@
+CLINICAL NOTE
+Patient ID: P1001
+Date: 2026-01-05
+Diagnosis: D001
+Clinical Summary:
+Patient presents with persistent symptoms consistent with D001.
+Diagnostic Test:
+MRI performed on 2026-01-03. Findings support the diagnosis.
+Treatment History:
+Six weeks of conservative treatment documented.
+Assessment:
+Patient appears to meet the clinical requirements for PROC001 under Policy P001.

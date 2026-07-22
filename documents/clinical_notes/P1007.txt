@@ -1,0 +1,12 @@
+CLINICAL NOTE
+Patient ID: P1007
+Date: 2026-01-20
+Diagnosis: D005
+Clinical Summary:
+Patient has D005 and requires PROC003.
+Medical Necessity:
+Clinical justification documented.
+Procedure:
+The clinical team requested PROC003.
+Administrative Note:
+The submitted claim contains a procedure code that does not match the requested procedure.

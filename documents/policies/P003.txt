@@ -1,0 +1,18 @@
+POLICY ID: P003
+POLICY NAME: Specialty Procedure Coverage
+
+Covered Procedure: PROC003
+Eligible Diagnosis: D005
+
+Coverage Criteria:
+1. The patient must have documented diagnosis D005.
+2. The clinical documentation must establish medical necessity.
+3. The procedure code submitted must be PROC003.
+
+Required Documentation:
+- Diagnosis confirmation
+- Clinical justification
+- Correct procedure code
+
+Exclusion:
+Claims with an incompatible diagnosis or incorrect procedure code may be denied.

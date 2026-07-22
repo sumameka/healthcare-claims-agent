@@ -1,0 +1,11 @@
+CLAIM DENIAL NOTICE
+Claim ID: C1003
+Patient ID: P1003
+Provider ID: PR003
+Policy Reference: P002
+Decision: DENIED
+Denial Reason: Prior authorization missing.
+Explanation:
+Prior authorization is required under Policy P002 and was not found in the submitted records.
+Required Action:
+Provide evidence of prior authorization or follow the applicable reconsideration process.

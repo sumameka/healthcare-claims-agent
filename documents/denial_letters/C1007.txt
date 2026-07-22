@@ -1,0 +1,11 @@
+CLAIM DENIAL NOTICE
+Claim ID: C1007
+Patient ID: P1007
+Provider ID: PR005
+Policy Reference: P003
+Decision: DENIED
+Denial Reason: Incorrect procedure coding.
+Explanation:
+The submitted procedure code does not match the clinically requested procedure.
+Required Action:
+Review coding and submit a corrected claim if appropriate.

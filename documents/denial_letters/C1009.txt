@@ -1,0 +1,11 @@
+CLAIM DENIAL NOTICE
+Claim ID: C1009
+Patient ID: P1009
+Provider ID: PR004
+Policy Reference: P003
+Decision: DENIED
+Denial Reason: Medical necessity not established.
+Explanation:
+The available documentation does not sufficiently establish medical necessity for the submitted procedure.
+Required Action:
+Provide additional clinical justification and supporting evidence.

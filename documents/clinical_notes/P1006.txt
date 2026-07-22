@@ -1,0 +1,12 @@
+CLINICAL NOTE
+Patient ID: P1006
+Date: 2026-01-16
+Diagnosis: D001
+Clinical Summary:
+Patient meets the documented clinical criteria for PROC001.
+Diagnostic Test:
+MRI available.
+Treatment History:
+Six weeks of conservative treatment documented.
+Administrative Note:
+A claim for the same patient, provider, procedure, and amount was submitted on the same date.

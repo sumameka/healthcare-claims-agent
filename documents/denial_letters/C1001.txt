@@ -1,0 +1,11 @@
+CLAIM DENIAL NOTICE
+Claim ID: C1001
+Patient ID: P1001
+Provider ID: PR001
+Policy Reference: P001
+Decision: DENIED
+Denial Reason: Insufficient supporting documentation.
+Explanation:
+The submitted documentation did not contain sufficient diagnostic evidence required under Policy P001.
+Required Action:
+Submit the missing diagnostic evidence for reconsideration.

@@ -1,0 +1,11 @@
+CLAIM DENIAL NOTICE
+Claim ID: C1004
+Patient ID: P1004
+Provider ID: PR004
+Policy Reference: P001
+Decision: DENIED
+Denial Reason: Diagnosis does not meet coverage criteria.
+Explanation:
+Policy P001 requires diagnosis D001 for PROC001. The submitted diagnosis is D003.
+Required Action:
+Review diagnosis and procedure eligibility.

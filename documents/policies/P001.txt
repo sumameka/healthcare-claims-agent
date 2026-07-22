@@ -1,0 +1,18 @@
+POLICY ID: P001
+POLICY NAME: Advanced Diagnostic Imaging Coverage
+
+Covered Procedure: PROC001
+Eligible Diagnosis: D001
+
+Coverage Criteria:
+1. The patient must have documented diagnosis D001.
+2. A diagnostic test relevant to the condition must be documented.
+3. At least six weeks of conservative treatment must be documented, unless clinically contraindicated.
+
+Required Documentation:
+- Diagnosis confirmation
+- Diagnostic test result
+- Prior conservative treatment history
+
+Exclusion:
+Coverage may be denied when required documentation is absent.

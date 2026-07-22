@@ -1,0 +1,11 @@
+CLAIM DENIAL NOTICE
+Claim ID: C1008
+Patient ID: P1008
+Provider ID: PR003
+Policy Reference: P002
+Decision: DENIED
+Denial Reason: Required clinical documentation missing.
+Explanation:
+Policy P002 requires a relevant cardiac diagnostic test. The submitted documentation does not contain the required report.
+Required Action:
+Submit the missing diagnostic report.

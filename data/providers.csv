@@ -1,0 +1,6 @@
+PROVIDER_ID,PROVIDER_NAME,SPECIALTY,STATE
+PR001,Provider Alpha,Orthopedics,NY
+PR002,Provider Beta,Orthopedics,CA
+PR003,Provider Gamma,Cardiology,TX
+PR004,Provider Delta,Radiology,FL
+PR005,Provider Epsilon,General Medicine,IL

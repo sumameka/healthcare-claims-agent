@@ -1,0 +1,13 @@
+CLAIM DENIAL NOTICE
+Claim ID: C1010
+Patient ID: P1010
+Provider ID: PR002
+Policy Reference: P001
+Decision: DENIED
+Denial Reason: Insufficient supporting documentation.
+Explanation:
+The claim was denied because required supporting documentation was considered incomplete.
+Required Action:
+Review the claim and supporting records for reconsideration.
+Investigation Note:
+This denial should be independently reviewed against the full clinical documentation and Policy P001.
